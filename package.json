@@ -1,0 +1,20 @@
+{
+  "name": "star-race-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ],
+  "scripts": {
+    "dev:client": "npm run dev -w client",
+    "dev:server": "npm run dev -w server",
+    "dev": "concurrently -k \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "npm run build -w client",
+    "lint": "echo 'lint not configured yet'"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

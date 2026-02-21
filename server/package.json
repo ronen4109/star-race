@@ -1,0 +1,19 @@
+{
+  "name": "server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js",
+    "smoke:race": "node scripts/smokeRace.js",
+    "smoke:rematch": "node scripts/smokeRematch.js",
+    "smoke:spectator": "node scripts/smokeSpectator.js",
+    "smoke:reconnect": "node scripts/smokeReconnect.js"
+  },
+  "dependencies": {
+    "@star-race/shared": "0.1.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1"
+  }
+}
